@@ -1,0 +1,10 @@
+dataset,model,algo,loss,nodes,features,classes,sens_attr,sens_attr_idx,sens_idx,predict_attr,remove_cols,max_nodes,init_lr_CE,weight_decay_CE,edge_wt_lr,hidden,dropout,K,alpha,tau,lambda_ce,rewire_ratio,rewire_warmup,epochs,n2p,runs
+bail,appnp,hard,DFL,18876,18,2,WHITE,0,0,RECID,[],10000,0.001,0,0.01,32,0.5,10,0.1,100,0.2,0.01,200,1000,2,1
+bail,gcn,hard,DFL,18876,18,2,WHITE,0,0,RECID,[],10000,0.01,0.0001,0.01,32,0.5,1,0.2,100,0.5,0.01,200,2500,2,1
+bail,sage,hard,DFL,18876,18,2,WHITE,0,0,RECID,[],10000,0.001,0.00001,0.01,32,0.5,1,0.2,25,0,0.02,200,2000,2,1
+credit,appnp,hard,DFL,30000,13,2,Age,1,1,NoDefaultNextMonth,['Single'],15000,0.001,0,0.01,32,0.5,10,0.1,25,0.25,0.01,200,500,2,1
+credit,gcn,hard,DFL,30000,13,2,Age,1,1,NoDefaultNextMonth,['Single'],15000,0.005,0.0005,0.01,32,0.5,1,0.2,50,0.2,0.01,200,1000,2,1
+credit,sage,hard,DFL,30000,13,2,Age,1,1,NoDefaultNextMonth,['Single'],15000,0.01,0,0.01,32,0.5,1,0.2,10,0.5,0.005,200,1000,2,1
+german,appnp,hard,DFL,1000,27,2,Gender,0,0,GoodCustomer,"['OtherLoansAtStore', 'PurposeOfLoan']",1000,0.01,0.0001,0.01,32,0.5,1,0.2,50,0.6,0.005,200,1200,3,1
+german,gcn,hard,DFL,1000,27,2,Gender,0,0,GoodCustomer,"['OtherLoansAtStore', 'PurposeOfLoan']",1000,0.01,0.0001,0.01,32,0.5,1,0.2,50,0.2,0.02,200,1000,2,1
+german,sage,hard,DFL,1000,27,2,Gender,0,0,GoodCustomer,"['OtherLoansAtStore', 'PurposeOfLoan']",1000,0.01,0.0001,0.01,32,0.5,1,0.2,25,0.05,0.01,250,1000,2,1
